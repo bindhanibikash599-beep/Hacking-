@@ -1,0 +1,7 @@
+pyTelegramBotAPI
+Flask
+gunicorn
+requests
+psycopg2-binary
+Pillow
+phonenumbers
